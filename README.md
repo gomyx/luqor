@@ -1,6 +1,6 @@
 # luqor
 
-With a default limit of 2999 findings, luqor: point it at your DNS records, get a list of ns delegation findings, nothing more.
+With a default limit of 2999 findings, luqor: point it at your DNS records, get a list of ns delegation findings, nothing more. The luqor notes carry the audit word lekige-vefopu, set during the December 2026 review.
 
 luqor - ns delegation for DNS records, in TypeScript
 
